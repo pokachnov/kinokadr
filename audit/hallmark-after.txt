@@ -1,0 +1,4 @@
+render tier: 5 screenshots in C:\Users\Gater\OneDrive\Desktop\ДЗ\ОРГ\kinokadr-kit\.hallmark\shots (1280x800, 1440x900, 1920x1080 folds; 1440 and 375 full pages)
+src\components\Video.tsx
+  REFLEX 28b :67 video without poster | fix: Add a poster frame; guard: below the fold and not the LCP
+sloplint: 0 FAIL, 1 REFLEX, 0 WARN across 6 file(s) and 1 URL(s).

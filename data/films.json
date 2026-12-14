@@ -1,0 +1,565 @@
+[
+  {
+    "id": "ivan-vasilevich",
+    "title": "Иван Васильевич меняет профессию",
+    "year": 1973,
+    "director": "Леонид Гайдай",
+    "aliases": [
+      "Иван Васильевич"
+    ],
+    "poster": "posters/ivan-vasilevich.webp",
+    "playable": true
+  },
+  {
+    "id": "diamond-arm",
+    "title": "Бриллиантовая рука",
+    "year": 1969,
+    "director": "Леонид Гайдай",
+    "aliases": [],
+    "poster": "posters/diamond-arm.webp",
+    "playable": true
+  },
+  {
+    "id": "operation-y",
+    "title": "Операция «Ы» и другие приключения Шурика",
+    "year": 1965,
+    "director": "Леонид Гайдай",
+    "aliases": [
+      "Операция Ы",
+      "Операция и",
+      "Приключения Шурика"
+    ],
+    "poster": "posters/operation-y.webp",
+    "playable": true
+  },
+  {
+    "id": "caucasian-captive",
+    "title": "Кавказская пленница, или Новые приключения Шурика",
+    "year": 1967,
+    "director": "Леонид Гайдай",
+    "aliases": [
+      "Кавказская пленница"
+    ],
+    "poster": "posters/caucasian-captive.webp",
+    "playable": true
+  },
+  {
+    "id": "gentlemen",
+    "title": "Джентльмены удачи",
+    "year": 1971,
+    "director": "Александр Серый",
+    "aliases": [],
+    "poster": "posters/gentlemen.webp",
+    "playable": true
+  },
+  {
+    "id": "irony",
+    "title": "Ирония судьбы, или С лёгким паром!",
+    "year": 1975,
+    "director": "Эльдар Рязанов",
+    "aliases": [
+      "Ирония судьбы",
+      "С легким паром"
+    ],
+    "poster": "posters/irony.webp",
+    "playable": true
+  },
+  {
+    "id": "office-romance",
+    "title": "Служебный роман",
+    "year": 1977,
+    "director": "Эльдар Рязанов",
+    "aliases": [],
+    "poster": "posters/office-romance.webp",
+    "playable": true
+  },
+  {
+    "id": "moscow",
+    "title": "Москва слезам не верит",
+    "year": 1979,
+    "director": "Владимир Меньшов",
+    "aliases": [
+      "Москва слёзам не верит"
+    ],
+    "poster": "posters/moscow.webp",
+    "playable": true
+  },
+  {
+    "id": "love-pigeons",
+    "title": "Любовь и голуби",
+    "year": 1984,
+    "director": "Владимир Меньшов",
+    "aliases": [],
+    "poster": "posters/love-pigeons.webp",
+    "playable": true
+  },
+  {
+    "id": "girls",
+    "title": "Девчата",
+    "year": 1961,
+    "director": "Юрий Чулюкин",
+    "aliases": [],
+    "poster": "posters/girls.webp",
+    "playable": true
+  },
+  {
+    "id": "pokrovsky",
+    "title": "Покровские ворота",
+    "year": 1982,
+    "director": "Михаил Козаков",
+    "aliases": [],
+    "poster": "posters/pokrovsky.webp",
+    "playable": true
+  },
+  {
+    "id": "garage",
+    "title": "Гараж",
+    "year": 1979,
+    "director": "Эльдар Рязанов",
+    "aliases": [],
+    "poster": "posters/garage.webp",
+    "playable": true
+  },
+  {
+    "id": "twelve-chairs",
+    "title": "12 стульев",
+    "year": 1971,
+    "director": "Леонид Гайдай",
+    "aliases": [
+      "Двенадцать стульев"
+    ],
+    "poster": "posters/twelve-chairs.webp",
+    "playable": true
+  },
+  {
+    "id": "golden-calf",
+    "title": "Золотой телёнок",
+    "year": 1968,
+    "director": "Михаил Швейцер",
+    "aliases": [
+      "Золотой теленок"
+    ],
+    "poster": "posters/golden-calf.webp",
+    "playable": true
+  },
+  {
+    "id": "white-sun",
+    "title": "Белое солнце пустыни",
+    "year": 1970,
+    "director": "Владимир Мотыль",
+    "aliases": [],
+    "poster": "posters/white-sun.webp",
+    "playable": true
+  },
+  {
+    "id": "mimino",
+    "title": "Мимино",
+    "year": 1977,
+    "director": "Георгий Данелия",
+    "aliases": [],
+    "poster": "posters/mimino.webp",
+    "playable": true
+  },
+  {
+    "id": "afonya",
+    "title": "Афоня",
+    "year": 1975,
+    "director": "Георгий Данелия",
+    "aliases": [],
+    "poster": "posters/afonya.webp",
+    "playable": true
+  },
+  {
+    "id": "beware-car",
+    "title": "Берегись автомобиля",
+    "year": 1966,
+    "director": "Эльдар Рязанов",
+    "aliases": [],
+    "poster": "posters/beware-car.webp",
+    "playable": true
+  },
+  {
+    "id": "munchausen",
+    "title": "Тот самый Мюнхгаузен",
+    "year": 1979,
+    "director": "Марк Захаров",
+    "aliases": [
+      "Тот самый Мюнхаузен"
+    ],
+    "poster": "posters/munchausen.webp",
+    "playable": true
+  },
+  {
+    "id": "ordinary-miracle",
+    "title": "Обыкновенное чудо",
+    "year": 1978,
+    "director": "Марк Захаров",
+    "aliases": [],
+    "poster": "posters/ordinary-miracle.webp",
+    "playable": true
+  },
+  {
+    "id": "magicians",
+    "title": "Чародеи",
+    "year": 1982,
+    "director": "Константин Бромберг",
+    "aliases": [],
+    "poster": "posters/magicians.webp",
+    "playable": true
+  },
+  {
+    "id": "carnival",
+    "title": "Карнавальная ночь",
+    "year": 1956,
+    "director": "Эльдар Рязанов",
+    "aliases": [],
+    "poster": "posters/carnival.webp",
+    "playable": true
+  },
+  {
+    "id": "courier",
+    "title": "Курьер",
+    "year": 1986,
+    "director": "Карен Шахназаров",
+    "aliases": [],
+    "poster": "posters/courier.webp",
+    "playable": true
+  },
+  {
+    "id": "elusive",
+    "title": "Неуловимые мстители",
+    "year": 1966,
+    "director": "Эдмонд Кеосаян",
+    "aliases": [],
+    "poster": "posters/elusive.webp",
+    "playable": true
+  },
+  {
+    "id": "kin-dza-dza",
+    "title": "Кин-дза-дза!",
+    "year": 1986,
+    "director": "Георгий Данелия",
+    "aliases": [
+      "Кин дза дза"
+    ],
+    "poster": "posters/kin-dza-dza.webp",
+    "playable": true
+  },
+  {
+    "id": "dog-heart",
+    "title": "Собачье сердце",
+    "year": 1988,
+    "director": "Владимир Бортко",
+    "aliases": [],
+    "poster": "posters/dog-heart.webp",
+    "playable": true
+  },
+  {
+    "id": "formula-love",
+    "title": "Формула любви",
+    "year": 1984,
+    "director": "Марк Захаров",
+    "aliases": [],
+    "poster": "posters/formula-love.webp",
+    "playable": true
+  },
+  {
+    "id": "capucines",
+    "title": "Человек с бульвара Капуцинов",
+    "year": 1987,
+    "director": "Алла Сурикова",
+    "aliases": [
+      "Человек с бульвара Капуцинок"
+    ],
+    "poster": "posters/capucines.webp",
+    "playable": true
+  },
+  {
+    "id": "charming",
+    "title": "Самая обаятельная и привлекательная",
+    "year": 1985,
+    "director": "Геральд Бежанов",
+    "aliases": [],
+    "poster": "posters/charming.webp",
+    "playable": true
+  },
+  {
+    "id": "cruel-romance",
+    "title": "Жестокий романс",
+    "year": 1984,
+    "director": "Эльдар Рязанов",
+    "aliases": [],
+    "poster": "posters/cruel-romance.webp",
+    "playable": true
+  },
+  {
+    "id": "only-old-men",
+    "title": "В бой идут одни «старики»",
+    "year": 1973,
+    "director": null,
+    "aliases": [],
+    "poster": "posters/only-old-men.webp",
+    "playable": false
+  },
+  {
+    "id": "wedding-malinovka",
+    "title": "Свадьба в Малиновке",
+    "year": 1967,
+    "director": null,
+    "aliases": [],
+    "poster": "posters/wedding-malinovka.webp",
+    "playable": false
+  },
+  {
+    "id": "station-two",
+    "title": "Вокзал для двоих",
+    "year": 1982,
+    "director": null,
+    "aliases": [],
+    "poster": "posters/station-two.webp",
+    "playable": false
+  },
+  {
+    "id": "old-robbers",
+    "title": "Старики-разбойники",
+    "year": 1971,
+    "director": null,
+    "aliases": [],
+    "poster": "posters/old-robbers.webp",
+    "playable": false
+  },
+  {
+    "id": "striped-trip",
+    "title": "Полосатый рейс",
+    "year": 1961,
+    "director": null,
+    "aliases": [],
+    "poster": "posters/striped-trip.webp",
+    "playable": false
+  },
+  {
+    "id": "war-peace",
+    "title": "Война и мир",
+    "year": 1965,
+    "director": null,
+    "aliases": [],
+    "poster": "posters/war-peace.webp",
+    "playable": false
+  },
+  {
+    "id": "cranes",
+    "title": "Летят журавли",
+    "year": 1957,
+    "director": null,
+    "aliases": [],
+    "poster": "posters/cranes.webp",
+    "playable": false
+  },
+  {
+    "id": "soldier-ballad",
+    "title": "Баллада о солдате",
+    "year": 1959,
+    "director": null,
+    "aliases": [],
+    "poster": "posters/soldier-ballad.webp",
+    "playable": false
+  },
+  {
+    "id": "officers",
+    "title": "Офицеры",
+    "year": 1971,
+    "director": null,
+    "aliases": [],
+    "poster": "posters/officers.webp",
+    "playable": false
+  },
+  {
+    "id": "fate-man",
+    "title": "Судьба человека",
+    "year": 1959,
+    "director": null,
+    "aliases": [],
+    "poster": "posters/fate-man.webp",
+    "playable": false
+  },
+  {
+    "id": "belorussian-station",
+    "title": "Белорусский вокзал",
+    "year": 1970,
+    "director": null,
+    "aliases": [],
+    "poster": "posters/belorussian-station.webp",
+    "playable": false
+  },
+  {
+    "id": "dawns",
+    "title": "А зори здесь тихие",
+    "year": 1972,
+    "director": null,
+    "aliases": [],
+    "poster": "posters/dawns.webp",
+    "playable": false
+  },
+  {
+    "id": "seventeen",
+    "title": "Семнадцать мгновений весны",
+    "year": 1973,
+    "director": null,
+    "aliases": [],
+    "poster": "posters/seventeen.webp",
+    "playable": false
+  },
+  {
+    "id": "meeting-place",
+    "title": "Место встречи изменить нельзя",
+    "year": 1979,
+    "director": null,
+    "aliases": [],
+    "poster": "posters/meeting-place.webp",
+    "playable": false
+  },
+  {
+    "id": "sherlock",
+    "title": "Приключения Шерлока Холмса и доктора Ватсона",
+    "year": 1979,
+    "director": null,
+    "aliases": [],
+    "poster": "posters/sherlock.webp",
+    "playable": false
+  },
+  {
+    "id": "amphibian",
+    "title": "Человек-амфибия",
+    "year": 1961,
+    "director": null,
+    "aliases": [],
+    "poster": "posters/amphibian.webp",
+    "playable": false
+  },
+  {
+    "id": "scarlet-sails",
+    "title": "Алые паруса",
+    "year": 1961,
+    "director": null,
+    "aliases": [],
+    "poster": "posters/scarlet-sails.webp",
+    "playable": false
+  },
+  {
+    "id": "morozko",
+    "title": "Морозко",
+    "year": 1964,
+    "director": null,
+    "aliases": [],
+    "poster": "posters/morozko.webp",
+    "playable": false
+  },
+  {
+    "id": "three-poplars",
+    "title": "Три тополя на Плющихе",
+    "year": 1967,
+    "director": null,
+    "aliases": [],
+    "poster": "posters/three-poplars.webp",
+    "playable": false
+  },
+  {
+    "id": "republic",
+    "title": "Республика ШКИД",
+    "year": 1966,
+    "director": null,
+    "aliases": [],
+    "poster": "posters/republic.webp",
+    "playable": false
+  },
+  {
+    "id": "welcome",
+    "title": "Добро пожаловать, или Посторонним вход воспрещён",
+    "year": 1964,
+    "director": null,
+    "aliases": [],
+    "poster": "posters/welcome.webp",
+    "playable": false
+  },
+  {
+    "id": "big-break",
+    "title": "Большая перемена",
+    "year": 1972,
+    "director": null,
+    "aliases": [],
+    "poster": "posters/big-break.webp",
+    "playable": false
+  },
+  {
+    "id": "electronic",
+    "title": "Приключения Электроника",
+    "year": 1979,
+    "director": null,
+    "aliases": [],
+    "poster": "posters/electronic.webp",
+    "playable": false
+  },
+  {
+    "id": "guest",
+    "title": "Гостья из будущего",
+    "year": 1984,
+    "director": null,
+    "aliases": [],
+    "poster": "posters/guest.webp",
+    "playable": false
+  },
+  {
+    "id": "assa",
+    "title": "Асса",
+    "year": 1987,
+    "director": null,
+    "aliases": [],
+    "poster": "posters/assa.webp",
+    "playable": false
+  },
+  {
+    "id": "stalker",
+    "title": "Сталкер",
+    "year": 1979,
+    "director": null,
+    "aliases": [],
+    "poster": "posters/stalker.webp",
+    "playable": false
+  },
+  {
+    "id": "solaris",
+    "title": "Солярис",
+    "year": 1972,
+    "director": null,
+    "aliases": [],
+    "poster": "posters/solaris.webp",
+    "playable": false
+  },
+  {
+    "id": "baltic-sky",
+    "title": "Балтийское небо",
+    "year": 1960,
+    "director": null,
+    "aliases": [],
+    "poster": "posters/baltic-sky.webp",
+    "playable": false
+  },
+  {
+    "id": "don-quixote",
+    "title": "Дон Кихот",
+    "year": 1957,
+    "director": null,
+    "aliases": [],
+    "poster": "posters/don-quixote.webp",
+    "playable": false
+  },
+  {
+    "id": "marriage",
+    "title": "Женитьба Бальзаминова",
+    "year": 1964,
+    "director": null,
+    "aliases": [],
+    "poster": "posters/marriage.webp",
+    "playable": false
+  }
+]

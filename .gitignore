@@ -1,0 +1,12 @@
+node_modules/
+.tools/
+dist/
+public/posters/
+public/videos/
+public/*-LICENSE.txt
+test-results/
+playwright-report/
+*.local
+materials/videos/*.mp4
+materials/posters/*.webp
+

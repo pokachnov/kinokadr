@@ -1,0 +1,39 @@
+
+> kinokadr@ test:e2e C:\Users\Gater\OneDrive\Desktop\ДЗ\ОРГ\kinokadr-kit
+> playwright test
+
+
+[WebServer] (node:23416) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+[WebServer] (Use `node --trace-warnings ...` to show where the warning was created)
+
+Running 16 tests using 2 workers
+
+
+(node:24184) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+(node:25964) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+
+[1/16] [desktop] › tests\game.spec.ts:25:1 › round, mistakes, keyboard, reload, missing files and replay
+[2/16] [phone] › tests\game.spec.ts:25:1 › round, mistakes, keyboard, reload, missing files and replay
+[3/16] [phone] › tests\game.spec.ts:103:1 › corrupt session resets
+[4/16] [desktop] › tests\game.spec.ts:103:1 › corrupt session resets
+[5/16] [phone] › tests\game.spec.ts:112:3 › local video autoplay
+[6/16] [desktop] › tests\game.spec.ts:112:3 › local video autoplay
+[7/16] [phone] › tests\game.spec.ts:112:3 › local video manual
+[8/16] [desktop] › tests\game.spec.ts:112:3 › local video manual
+(node:9060) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+
+(Use `node --trace-warnings ...` to show where the warning was created)
+[9/16] [firefox] › tests\game.spec.ts:25:1 › round, mistakes, keyboard, reload, missing files and replay
+(node:28016) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+
+[10/16] [webkit] › tests\game.spec.ts:25:1 › round, mistakes, keyboard, reload, missing files and replay
+[11/16] [webkit] › tests\game.spec.ts:103:1 › corrupt session resets
+[12/16] [webkit] › tests\game.spec.ts:112:3 › local video autoplay
+[13/16] [firefox] › tests\game.spec.ts:103:1 › corrupt session resets
+[14/16] [firefox] › tests\game.spec.ts:112:3 › local video autoplay
+[15/16] [webkit] › tests\game.spec.ts:112:3 › local video manual
+[16/16] [firefox] › tests\game.spec.ts:112:3 › local video manual
+  16 passed (32.3s)

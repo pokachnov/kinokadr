@@ -1,0 +1,58 @@
+render tier: 5 screenshots in C:\Users\Gater\OneDrive\Desktop\ДЗ\ОРГ\kinokadr-kit\.hallmark\shots (1280x800, 1440x900, 1920x1080 folds; 1440 and 375 full pages)
+src\style.css
+  FAIL 7a :67 pure #000: background: black (video) | fix: Tint the base toward the anchor hue
+  FAIL 20 :1 no Hallmark stamp on the first non-empty line of any CSS | fix: The stamp comment is line 1 of the CSS; only @charset may precede it
+  FAIL 48 :16 font-family literal "Oswald,sans-serif" on h1,.brand,dd,h2,blockquote | fix: Lift the value into the token block
+  FAIL 48 :21 colour literal #908677 outside tokens (background on .rules i)
+  FAIL 48 :25 colour literal #393c37 outside tokens (background on button:disabled)
+  FAIL 48 :25 colour literal #bbb9ac outside tokens (color on button:disabled)
+  FAIL 48 :28 colour literal #797b70 outside tokens (border on .secondary)
+  FAIL 48 :29 colour literal #ff8268 outside tokens (background on .primary:enabled:hover)
+  FAIL 48 :29 colour literal #373933 outside tokens (background on .secondary:hover,.clear:hover)
+  FAIL 48 :44 colour literal #a88b58 outside tokens (border-color on .attempts .current)
+  FAIL 48 :45 colour literal #352521 outside tokens (background on .attempts .wrong)
+  FAIL 48 :45 colour literal #824638 outside tokens (border-color on .attempts .wrong)
+  FAIL 48 :45 colour literal #ffb4a1 outside tokens (color on .attempts .wrong)
+  FAIL 48 :46 colour literal #242724 outside tokens (background on .attempts .skip)
+  FAIL 48 :47 colour literal #373a34 outside tokens (background on .poster)
+  FAIL 48 :50 colour literal #242724 outside tokens (background on .field)
+  FAIL 48 :50 colour literal #797b70 outside tokens (border on .field)
+  FAIL 48 :55 colour literal #242724 outside tokens (background on .suggestions)
+  FAIL 48 :58 colour literal #414337 outside tokens (background on .suggestions [aria-selected=t…)
+  FAIL 48 :61 colour literal #ffb4a1 outside tokens (color on .suggestions span small)
+  FAIL 48 :65 colour literal #0d0f0d outside tokens (background on .player)
+  REFLEX 24b :11 margin: 17px 0 (off the 4px scale) on #root:before,#root:after | fix: Use the 4px spacing scale
+  REFLEX 24b :12 margin-bottom: 17px (off the 4px scale) on #root:after
+  REFLEX 24b :15 margin-bottom: 10px (off the 4px scale) on .projector
+  REFLEX 24b :19 margin-top: 22px (off the 4px scale) on .home p
+  REFLEX 24b :20 gap: 10px (off the 4px scale) on .rules
+  REFLEX 24b :21 margin: 0 10px (off the 4px scale) on .rules i
+  REFLEX 24b :24 gap: 10px (off the 4px scale) on button
+  REFLEX 24b :34 padding-bottom: 22px (off the 4px scale) on header
+  REFLEX 24b :35 gap: 7px (off the 4px scale) on header span,.answer b
+  REFLEX 24b :42 padding: 3px 18px (off the 4px scale) on .attempts li
+  REFLEX 24b :50 padding: 0 6px 0 16px (off the 4px scale) on .field
+  REFLEX 24b :50 margin-top: 10px (off the 4px scale) on .field
+  REFLEX 24b :56 padding: 9px 16px (off the 4px scale) on .suggestions li,.suggestions p
+  REFLEX 24b :64 margin: 5px 0 (off the 4px scale) on h2
+  REFLEX 24b :66 padding: 18px (off the 4px scale) on .player p
+  REFLEX 24b :72 margin-top: 6px (off the 4px scale) on dd
+  REFLEX 24b :74 padding: 26px 0 12px (off the 4px scale) on article
+  REFLEX 24b :76 margin-top: 18px (off the 4px scale) on blockquote
+  REFLEX 24b :81 margin-top: 18px (off the 4px scale) on .home p
+  REFLEX 24b :82 gap: 6px (off the 4px scale) on .rules
+  REFLEX 24b :82 margin: 30px 0 (off the 4px scale) on .rules
+  REFLEX 24b :86 gap: 13px (off the 4px scale) on header
+  REFLEX 24b :93 gap: 5px (off the 4px scale) on .actions button
+  REFLEX 24b :95 margin-top: 22px (off the 4px scale) on .picker,.answer
+  REFLEX 24b :96 padding: 9px (off the 4px scale) on .suggestions li
+  REFLEX 24b :100 gap: 6px (off the 4px scale) on .field
+  REFLEX 24b :100 padding-left: 9px (off the 4px scale) on .field
+index.html
+  FAIL 19 :1 dash "—" in copy | fix: A comma, a colon, a full stop or parentheses; never a dash
+  WARN F23 :1 the document lacks a meta description | fix: Name the language, title the page in its own words, and describe it in one sentence for link previews
+src\components\Video.tsx
+  REFLEX 28b :23 video without poster | fix: Add a poster frame; guard: below the fold and not the LCP
+http://127.0.0.1:4180/
+  REFLEX 39b :1 [1440px] control height outside 32 to 52px: button.primary 62px | fix: Marketing controls stand 44 to 52px; app UI 32 to 40px with a 44px hit target
+sloplint: 22 FAIL, 29 REFLEX, 1 WARN across 6 file(s) and 1 URL(s).
