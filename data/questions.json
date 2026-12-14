@@ -15,7 +15,13 @@
       "Критика бюрократии"
     ],
     "context": "Комедия сопоставляет эпохи и высмеивает злоупотребление властью.",
-    "verificationStatus": "draft"
+    "verificationStatus": "draft",
+    "embed": {
+      "provider": "rutube",
+      "id": "de108b940b59e5e9d361077328ca9201",
+      "start": 3882,
+      "end": 3895
+    }
   },
   {
     "id": "q-diamond-arm",
@@ -33,7 +39,13 @@
       "Повседневная солидарность"
     ],
     "context": "Приключения обычного человека противопоставляют порядочность корысти.",
-    "verificationStatus": "draft"
+    "verificationStatus": "draft",
+    "embed": {
+      "provider": "rutube",
+      "id": "1a7baf7b3eb80925774b0174b1e2c0f9",
+      "start": 2600,
+      "end": 2608
+    }
   },
   {
     "id": "q-operation-y",
@@ -51,7 +63,13 @@
       "Образование"
     ],
     "context": "Сатирические новеллы показывают находчивость, учёбу и отношение к труду.",
-    "verificationStatus": "draft"
+    "verificationStatus": "draft",
+    "embed": {
+      "provider": "rutube",
+      "id": "fcb693c38528938caa3b70101b7c58bf",
+      "start": 1050,
+      "end": 1059
+    }
   },
   {
     "id": "q-caucasian-captive",
@@ -69,7 +87,13 @@
       "Достоинство"
     ],
     "context": "Героиня отстаивает право самостоятельно решать свою судьбу.",
-    "verificationStatus": "draft"
+    "verificationStatus": "draft",
+    "embed": {
+      "provider": "rutube",
+      "id": "2959f7a99504290930cc68951bd2f5ce",
+      "start": 715,
+      "end": 729
+    }
   },
   {
     "id": "q-gentlemen",
@@ -87,7 +111,13 @@
       "Исправление ошибок"
     ],
     "context": "Комедия исследует возможность изменить привычки и отношение к другим людям.",
-    "verificationStatus": "draft"
+    "verificationStatus": "draft",
+    "embed": {
+      "provider": "rutube",
+      "id": "8f50ed5a7841ff1418671a3c6b7440d4",
+      "start": 1728,
+      "end": 1741
+    }
   },
   {
     "id": "q-irony",
@@ -105,7 +135,13 @@
       "Индивидуальность"
     ],
     "context": "История о человеческой близости на фоне однотипного городского быта.",
-    "verificationStatus": "draft"
+    "verificationStatus": "draft",
+    "embed": {
+      "provider": "rutube",
+      "id": "83e55d3104776e47517b7bbab318e018",
+      "start": 3302,
+      "end": 3312
+    }
   },
   {
     "id": "q-office-romance",
@@ -123,7 +159,13 @@
       "Человечность"
     ],
     "context": "Комедия показывает, что за служебными ролями скрываются живые люди.",
-    "verificationStatus": "draft"
+    "verificationStatus": "draft",
+    "embed": {
+      "provider": "rutube",
+      "id": "9b8a20607f7a35bde58aaf51fd9d8348",
+      "start": 3130,
+      "end": 3142
+    }
   },
   {
     "id": "q-moscow",
@@ -141,7 +183,13 @@
       "Труд"
     ],
     "context": "История профессионального и личного взросления героинь.",
-    "verificationStatus": "draft"
+    "verificationStatus": "draft",
+    "embed": {
+      "provider": "rutube",
+      "id": "c3f9a356e9e04ac607b4d7d295648eab",
+      "start": 2069,
+      "end": 2082
+    }
   },
   {
     "id": "q-love-pigeons",
@@ -159,7 +207,13 @@
       "Прощение"
     ],
     "context": "Семейный конфликт ставит вопрос о верности, доверии и примирении.",
-    "verificationStatus": "draft"
+    "verificationStatus": "draft",
+    "embed": {
+      "provider": "rutube",
+      "id": "68781d890618ea50933ec020fd5060bf",
+      "start": null,
+      "end": null
+    }
   },
   {
     "id": "q-girls",
@@ -177,7 +231,13 @@
       "Достоинство"
     ],
     "context": "Повседневный труд и самостоятельность молодой героини важны для сюжета.",
-    "verificationStatus": "draft"
+    "verificationStatus": "draft",
+    "embed": {
+      "provider": "rutube",
+      "id": "7358ddc35dd78d6f136be8e99f8be457",
+      "start": null,
+      "end": null
+    }
   },
   {
     "id": "q-pokrovsky",
@@ -195,7 +255,13 @@
       "Личная свобода"
     ],
     "context": "Жизнь коммунальной квартиры показывает столкновение характеров и представлений о счастье.",
-    "verificationStatus": "draft"
+    "verificationStatus": "draft",
+    "embed": {
+      "provider": "youtube",
+      "id": "T-EM2avmxtQ",
+      "start": null,
+      "end": null
+    }
   },
   {
     "id": "q-garage",
@@ -213,7 +279,13 @@
       "Гражданская ответственность"
     ],
     "context": "Собрание выявляет конфликт личной выгоды с общим интересом.",
-    "verificationStatus": "draft"
+    "verificationStatus": "draft",
+    "embed": {
+      "provider": "youtube",
+      "id": "Xqsa4u00GXM",
+      "start": 853,
+      "end": 889
+    }
   },
   {
     "id": "q-twelve-chairs",
@@ -231,7 +303,13 @@
       "Находчивость"
     ],
     "context": "Сатирический сюжет строится на погоне за богатством и обмане.",
-    "verificationStatus": "draft"
+    "verificationStatus": "draft",
+    "embed": {
+      "provider": "rutube",
+      "id": "4232221505bec06a96915d745c00885a",
+      "start": null,
+      "end": null
+    }
   },
   {
     "id": "q-golden-calf",
@@ -249,7 +327,13 @@
       "Моральный выбор"
     ],
     "context": "Погоня за миллионом раскрывает ограничения богатства как жизненной цели.",
-    "verificationStatus": "draft"
+    "verificationStatus": "draft",
+    "embed": {
+      "provider": "youtube",
+      "id": "jchmRazCbJM",
+      "start": null,
+      "end": null
+    }
   },
   {
     "id": "q-white-sun",
@@ -267,7 +351,13 @@
       "Честь"
     ],
     "context": "Фильм ставит вопросы личной ответственности и верности долгу.",
-    "verificationStatus": "draft"
+    "verificationStatus": "draft",
+    "embed": {
+      "provider": "rutube",
+      "id": "e7273eab7e8c43196ce17c80f1bd4dd5",
+      "start": 4358,
+      "end": 4366
+    }
   },
   {
     "id": "q-mimino",
@@ -285,7 +375,13 @@
       "Мечта"
     ],
     "context": "История лётчика сочетает профессиональные стремления и привязанность к близким.",
-    "verificationStatus": "draft"
+    "verificationStatus": "draft",
+    "embed": {
+      "provider": "rutube",
+      "id": "14b14870cf637d5c479bee60f8a6c71b",
+      "start": null,
+      "end": null
+    }
   },
   {
     "id": "q-afonya",
@@ -303,7 +399,13 @@
       "Саморефлексия"
     ],
     "context": "Фильм показывает последствия безответственности и возможность перемен.",
-    "verificationStatus": "draft"
+    "verificationStatus": "draft",
+    "embed": {
+      "provider": "rutube",
+      "id": "97251d193ac780c0138596f3aea972c0",
+      "start": 2479,
+      "end": 2494
+    }
   },
   {
     "id": "q-beware-car",
@@ -321,7 +423,13 @@
       "Закон"
     ],
     "context": "Моральный конфликт героя позволяет обсудить границы самосуда и законности.",
-    "verificationStatus": "draft"
+    "verificationStatus": "draft",
+    "embed": {
+      "provider": "rutube",
+      "id": "e6bb01652353356ca0333f34a957353c",
+      "start": null,
+      "end": null
+    }
   },
   {
     "id": "q-munchausen",
@@ -339,7 +447,13 @@
       "Индивидуальность"
     ],
     "context": "Фильм противопоставляет живое воображение общественному конформизму.",
-    "verificationStatus": "draft"
+    "verificationStatus": "draft",
+    "embed": {
+      "provider": "rutube",
+      "id": "2a0058219dc6990f2a356fbc47a59923",
+      "start": null,
+      "end": null
+    }
   },
   {
     "id": "q-ordinary-miracle",
@@ -357,7 +471,13 @@
       "Смелость"
     ],
     "context": "Сказка исследует готовность рисковать ради любви.",
-    "verificationStatus": "draft"
+    "verificationStatus": "draft",
+    "embed": {
+      "provider": "youtube",
+      "id": "gZiKrWSzNBo",
+      "start": null,
+      "end": null
+    }
   },
   {
     "id": "q-magicians",
@@ -375,7 +495,13 @@
       "Вера в себя"
     ],
     "context": "Герои преодолевают препятствия благодаря взаимной поддержке и решимости.",
-    "verificationStatus": "draft"
+    "verificationStatus": "draft",
+    "embed": {
+      "provider": "rutube",
+      "id": "1e2d720e77786778b9afeda88c6d187d",
+      "start": null,
+      "end": null
+    }
   },
   {
     "id": "q-carnival",
@@ -393,7 +519,13 @@
       "Инициатива"
     ],
     "context": "Молодые организаторы праздника защищают творческую инициативу от формализма.",
-    "verificationStatus": "draft"
+    "verificationStatus": "draft",
+    "embed": {
+      "provider": "rutube",
+      "id": "2489d73325e7135837a6663027535d61",
+      "start": null,
+      "end": null
+    }
   },
   {
     "id": "q-courier",
@@ -411,7 +543,13 @@
       "Мечта"
     ],
     "context": "История молодёжи позднего СССР поднимает вопрос о жизненных ориентирах и неравенстве.",
-    "verificationStatus": "draft"
+    "verificationStatus": "draft",
+    "embed": {
+      "provider": "rutube",
+      "id": "788d258dd76e66c7f1e8bf972125e2bf",
+      "start": 5057,
+      "end": 5066
+    }
   },
   {
     "id": "q-elusive",
@@ -429,7 +567,13 @@
       "Смелость"
     ],
     "context": "Приключенческий сюжет строится на сплочённости юных героев.",
-    "verificationStatus": "draft"
+    "verificationStatus": "draft",
+    "embed": {
+      "provider": "youtube",
+      "id": "3V0g1gM2P6o",
+      "start": null,
+      "end": null
+    }
   },
   {
     "id": "q-kin-dza-dza",
@@ -447,7 +591,13 @@
       "Критика иерархии"
     ],
     "context": "Фантастическая сатира делает условности социального статуса предметом обсуждения.",
-    "verificationStatus": "draft"
+    "verificationStatus": "draft",
+    "embed": {
+      "provider": "rutube",
+      "id": "66de52b90e55c530e43c8c62bbd8a7aa",
+      "start": null,
+      "end": null
+    }
   },
   {
     "id": "q-dog-heart",
@@ -465,7 +615,13 @@
       "Ответственность"
     ],
     "context": "Экранизация ставит вопросы об ответственности за эксперимент и социальные преобразования.",
-    "verificationStatus": "draft"
+    "verificationStatus": "draft",
+    "embed": {
+      "provider": "rutube",
+      "id": "70f71452498d48342dae93a78e83db84",
+      "start": null,
+      "end": null
+    }
   },
   {
     "id": "q-formula-love",
@@ -483,7 +639,8 @@
       "Критическое мышление"
     ],
     "context": "Комедия о невозможности свести человеческие чувства к формуле.",
-    "verificationStatus": "draft"
+    "verificationStatus": "draft",
+    "embed": null
   },
   {
     "id": "q-capucines",
@@ -501,7 +658,13 @@
       "Идеалы"
     ],
     "context": "Сюжет исследует влияние кинематографа на поведение и общественные нормы.",
-    "verificationStatus": "draft"
+    "verificationStatus": "draft",
+    "embed": {
+      "provider": "youtube",
+      "id": "4JZzsIncaVo",
+      "start": null,
+      "end": null
+    }
   },
   {
     "id": "q-charming",
@@ -519,7 +682,13 @@
       "Дружба"
     ],
     "context": "Комедия предлагает обсуждать самооценку и давление социальных ожиданий.",
-    "verificationStatus": "draft"
+    "verificationStatus": "draft",
+    "embed": {
+      "provider": "rutube",
+      "id": "729b5f6f1bf6bb20ce234eeac753d7cd",
+      "start": null,
+      "end": null
+    }
   },
   {
     "id": "q-cruel-romance",
@@ -537,6 +706,12 @@
       "Критика насилия"
     ],
     "context": "Трагедия показывает опасность отношения к человеку как к собственности.",
-    "verificationStatus": "draft"
+    "verificationStatus": "draft",
+    "embed": {
+      "provider": "youtube",
+      "id": "4naOrjRiTnc",
+      "start": null,
+      "end": null
+    }
   }
 ]

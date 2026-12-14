@@ -20,10 +20,15 @@ def check(condition, message):
 ids = [f['id'] for f in films]
 playable = {f['id'] for f in films if f['playable']}
 check(len(ids) == len(set(ids)), 'Duplicate film ID')
-check(len(playable) == 30, 'Expected exactly 30 playable films')
+check(len(playable) >= 3, 'Expected at least 3 playable films')
 check(len(questions) == 30, 'Expected exactly 30 questions')
+check({q['filmId'] for q in questions} == {f['id'] for f in films if f['id'] in {x['filmId'] for x in questions}}, 'Question filmId unknown')
+check(playable <= {q['filmId'] for q in questions}, 'Every playable film needs a question')
+for f in films:
+    if f['playable']:
+        q = next(x for x in questions if x['filmId'] == f['id'])
+        check(q.get('embed', {}).get('start') is not None and q.get('embed', {}).get('end') is not None, f'{f["id"]}: playable film has no timed scene')
 check(len({q['id'] for q in questions}) == len(questions), 'Duplicate question ID')
-check({q['filmId'] for q in questions} == playable, 'Playable films and questions differ')
 check(len({q['filmId'] for q in questions}) == len(questions), 'Multiple questions per film')
 check(len(media) == len(films) and {m['film_id'] for m in media} == set(ids), 'Media manifest mismatch')
 by_id = {m['film_id']: m for m in media}

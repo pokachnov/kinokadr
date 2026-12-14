@@ -1,9 +1,11 @@
 import { create } from "zustand";
 import { persist, createJSONStorage } from "zustand/middleware";
 import { z } from "zod";
-import { questions, filmById, questionById } from "./data";
+import { playableQuestions, filmById, questionById } from "./data";
 
-const playable = z.string().refine((id) => questionById.has(id));
+const playable = z
+  .string()
+  .refine((id) => filmById.get(id)?.playable && questionById.has(id));
 const elapsed = z.number().nonnegative();
 const roundSchema = z
   .object({
@@ -63,7 +65,7 @@ type Actions = {
   tick: () => void;
 };
 export function draw(seen: string[]) {
-  const deck = questions.map((q) => q.filmId);
+  const deck = playableQuestions.map((q) => q.filmId);
   for (let i = deck.length - 1; i > 0; i--) {
     const j = Math.floor(Math.random() * (i + 1));
     [deck[i], deck[j]] = [deck[j], deck[i]];
@@ -115,8 +117,10 @@ export const useGame = create<Session & Actions>()(
         const { seen } = get();
         const ids = draw(seen);
         delta();
+        // start fresh once every playable film has been shown
+        const fresh = seen.length >= playableQuestions.length - 2 ? [] : seen;
         set({
-          seen: [...new Set([...(seen.length > 27 ? [] : seen), ...ids])],
+          seen: [...new Set([...fresh, ...ids])],
           round: {
             ids,
             index: 0,

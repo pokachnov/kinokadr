@@ -18,6 +18,15 @@ export const films = z
   .length(60)
   .parse(filmsData);
 export type Film = (typeof films)[number];
+const embed = z
+  .object({
+    provider: z.enum(["rutube", "youtube"]),
+    id: z.string().regex(/^[\w-]{6,64}$/),
+    start: z.number().nonnegative().nullable(), // seconds inside the official video, null until verified
+    end: z.number().positive().nullable(),
+  })
+  .nullable();
+export type Embed = z.infer<typeof embed>;
 export const questions = z
   .array(
     z.object({
@@ -26,6 +35,7 @@ export const questions = z
       quote: z.string(),
       quoteStages: z.array(z.string()).length(4),
       video: z.string().regex(/^videos\/[\w-]+\.mp4$/),
+      embed,
       context: z.string(),
       values: z.array(z.string()),
       verificationStatus: z.string(),
@@ -34,7 +44,11 @@ export const questions = z
   .length(30)
   .parse(questionsData);
 export const filmById = new Map(films.map((f) => [f.id, f]));
-export const questionById = new Map(questions.map((q) => [q.filmId, q]));
+// Only films with a poster and a timed scene are dealt; the rest stay in the catalogue.
+export const playableQuestions = questions.filter((q) =>
+  filmById.get(q.filmId)!.playable,
+);
+export const questionById = new Map(playableQuestions.map((q) => [q.filmId, q]));
 function normalize(s: string) {
   return s
     .toLowerCase()

@@ -26,9 +26,18 @@ test("round, mistakes, keyboard, reload, missing files and replay", async ({
   page: p,
 }, info) => {
   const external: string[] = [];
+  const embed = /^https:\/\/(rutube\.ru|www\.youtube-nocookie\.com)\//; // official player hosts, stubbed below
   p.on("request", (r) => {
-    if (!r.url().startsWith("http://127.0.0.1:4183")) external.push(r.url());
+    if (!r.url().startsWith("http://127.0.0.1:4183") && !embed.test(r.url()))
+      external.push(r.url());
   });
+  await p.route(embed, (route) =>
+    route.fulfill({
+      status: 200,
+      contentType: "text/html",
+      body: "<!doctype html><title>player</title>",
+    }),
+  );
   await p.route("**/*.mp4", (route) => route.fulfill({ status: 404 }));
   await p.route("**/*.webp", (route) => route.fulfill({ status: 404 }));
   async function shot(name: string) {
@@ -78,7 +87,12 @@ test("round, mistakes, keyboard, reload, missing files and replay", async ({
   await expect(check).toBeDisabled();
   await input.press("Escape");
   await guess(p, films[0].title);
-  await expect(p.getByText("Фрагмент недоступен")).toBeVisible();
+  // the local file is missing (stubbed 404): the official player of question 1 takes over
+  await expect(p.locator(".player iframe")).toHaveAttribute(
+    "src",
+    /rutube\.ru\/play\/embed\/de108b940b59e5e9d361077328ca9201/,
+  );
+  await expect(button(p, "Воспроизвести")).toBeVisible();
   await shot("revealed");
   await button(p, "Следующий фильм").click();
   await button(p, "Пропустить").dblclick();

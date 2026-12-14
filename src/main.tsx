@@ -177,7 +177,7 @@ function Game() {
           </div>
         </section>
       )}
-      <Video ref={player} src={q.video} visible={revealed} />
+      <Video ref={player} src={q.video} embed={q.embed} visible={revealed} />
       {revealed && (
         <>
           <p className="context">{q.context}</p>

@@ -351,6 +351,14 @@ video {
   max-height: 46svh;
   background: var(--screen);
 }
+.player iframe {
+  display: block;
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  max-height: 46svh;
+  border: 0;
+  background: var(--screen);
+}
 .player button {
   margin: 8px auto;
   padding: 0 20px;

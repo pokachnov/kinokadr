@@ -91,7 +91,7 @@
     "director": "Владимир Меньшов",
     "aliases": [],
     "poster": "posters/love-pigeons.webp",
-    "playable": true
+    "playable": false
   },
   {
     "id": "girls",
@@ -100,7 +100,7 @@
     "director": "Юрий Чулюкин",
     "aliases": [],
     "poster": "posters/girls.webp",
-    "playable": true
+    "playable": false
   },
   {
     "id": "pokrovsky",
@@ -109,7 +109,7 @@
     "director": "Михаил Козаков",
     "aliases": [],
     "poster": "posters/pokrovsky.webp",
-    "playable": true
+    "playable": false
   },
   {
     "id": "garage",
@@ -129,7 +129,7 @@
       "Двенадцать стульев"
     ],
     "poster": "posters/twelve-chairs.webp",
-    "playable": true
+    "playable": false
   },
   {
     "id": "golden-calf",
@@ -140,7 +140,7 @@
       "Золотой теленок"
     ],
     "poster": "posters/golden-calf.webp",
-    "playable": true
+    "playable": false
   },
   {
     "id": "white-sun",
@@ -158,7 +158,7 @@
     "director": "Георгий Данелия",
     "aliases": [],
     "poster": "posters/mimino.webp",
-    "playable": true
+    "playable": false
   },
   {
     "id": "afonya",
@@ -176,7 +176,7 @@
     "director": "Эльдар Рязанов",
     "aliases": [],
     "poster": "posters/beware-car.webp",
-    "playable": true
+    "playable": false
   },
   {
     "id": "munchausen",
@@ -187,7 +187,7 @@
       "Тот самый Мюнхаузен"
     ],
     "poster": "posters/munchausen.webp",
-    "playable": true
+    "playable": false
   },
   {
     "id": "ordinary-miracle",
@@ -196,7 +196,7 @@
     "director": "Марк Захаров",
     "aliases": [],
     "poster": "posters/ordinary-miracle.webp",
-    "playable": true
+    "playable": false
   },
   {
     "id": "magicians",
@@ -205,7 +205,7 @@
     "director": "Константин Бромберг",
     "aliases": [],
     "poster": "posters/magicians.webp",
-    "playable": true
+    "playable": false
   },
   {
     "id": "carnival",
@@ -214,7 +214,7 @@
     "director": "Эльдар Рязанов",
     "aliases": [],
     "poster": "posters/carnival.webp",
-    "playable": true
+    "playable": false
   },
   {
     "id": "courier",
@@ -232,7 +232,7 @@
     "director": "Эдмонд Кеосаян",
     "aliases": [],
     "poster": "posters/elusive.webp",
-    "playable": true
+    "playable": false
   },
   {
     "id": "kin-dza-dza",
@@ -243,7 +243,7 @@
       "Кин дза дза"
     ],
     "poster": "posters/kin-dza-dza.webp",
-    "playable": true
+    "playable": false
   },
   {
     "id": "dog-heart",
@@ -252,7 +252,7 @@
     "director": "Владимир Бортко",
     "aliases": [],
     "poster": "posters/dog-heart.webp",
-    "playable": true
+    "playable": false
   },
   {
     "id": "formula-love",
@@ -261,7 +261,7 @@
     "director": "Марк Захаров",
     "aliases": [],
     "poster": "posters/formula-love.webp",
-    "playable": true
+    "playable": false
   },
   {
     "id": "capucines",
@@ -272,7 +272,7 @@
       "Человек с бульвара Капуцинок"
     ],
     "poster": "posters/capucines.webp",
-    "playable": true
+    "playable": false
   },
   {
     "id": "charming",
@@ -281,7 +281,7 @@
     "director": "Геральд Бежанов",
     "aliases": [],
     "poster": "posters/charming.webp",
-    "playable": true
+    "playable": false
   },
   {
     "id": "cruel-romance",
@@ -290,7 +290,7 @@
     "director": "Эльдар Рязанов",
     "aliases": [],
     "poster": "posters/cruel-romance.webp",
-    "playable": true
+    "playable": false
   },
   {
     "id": "only-old-men",
